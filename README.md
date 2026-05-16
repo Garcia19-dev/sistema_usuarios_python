@@ -223,3 +223,6 @@ __pycache__/
 
 ## 👨‍💻 Autor
 Aprendiz: Andres Jaramillo Garcia
+
+## Link del video
+https://youtu.be/beKllZMQdqE
